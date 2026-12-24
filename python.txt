@@ -1,0 +1,45 @@
+# Ignore #
+Please do not change anything, or your client will not launch.
+# Ignore #
+
+# Ignore #
+DATA
+# Ignore #
+
+import os
+import re
+import sys
+import json
+import time
+import hashlib
+import threading
+import subprocess
+import urllib.request
+import webbrowser
+import queue
+import shlex
+from pathlib import Path
+from concurrent.futures import ThreadPoolExecutor
+from tkinter import filedialog, messagebox
+from urllib.parse import urlencode
+
+import tkinter as tk
+import customtkinter as ctk
+from PIL import Image, ImageOps
+
+APP_NAME = "GameHub"
+VERSION = "3.1"
+ROOT = Path(sys.executable).resolve().parent if getattr(sys, "frozen", False) else Path(__file__).resolve().parent
+DATA_DIR = ROOT / "mdt" / "data"
+GAMES_DIR = DATA_DIR / "games"
+APPDATA = Path(os.environ.get("APPDATA", str(Path.home()))) / "GameHub"
+COVERS_DIR = APPDATA / "covers"
+SETTINGS_FILE = APPDATA / "settings.json"
+STATS_FILE = APPDATA / "stats.json"
+
+for folder in (GAMES_DIR, COVERS_DIR):
+    folder.mkdir(parents=True, exist_ok=True)
+
+if __name__ == "__main__":
+    app = GameHub()
+    app.mainloop()

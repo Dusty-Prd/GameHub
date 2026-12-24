@@ -1,0 +1,183 @@
+"fi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Clear, step-by-step instructions for installing Python on Windows 10 or Windows 11.">
+  <title>Python Installation Guide | GameHub</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #090910;
+      --panel: #131321;
+      --panel2: #19192b;
+      --text: #f4f2ff;
+      --muted: #aaa8bd;
+      --purple: #9b75ff;
+      --purple2: #7650df;
+      --line: #2b2940;
+      --green: #64d6a0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: radial-gradient(ellipse at 15% 0%, #21163d 0, transparent 38%), var(--bg);
+      color: var(--text);
+      font: 16px/1.65 "Segoe UI", Arial, sans-serif;
+    }
+    .wrap { width: min(940px, calc(100% - 32px)); margin: 0 auto; }
+    header { padding: 58px 0 34px; }
+    .brand { color: var(--purple); font-weight: 800; letter-spacing: .16em; font-size: .78rem; }
+    h1 { font-size: clamp(2.2rem, 6vw, 3.8rem); line-height: 1.08; margin: 14px 0; }
+    .intro { color: var(--muted); max-width: 680px; font-size: 1.08rem; }
+    .tag {
+      display: inline-block; border: 1px solid #55418b; color: #d7caff;
+      background: #251b3d; padding: 5px 11px; border-radius: 999px;
+      font-size: .82rem; margin-top: 12px;
+    }
+    main { padding-bottom: 56px; }
+    .card {
+      background: linear-gradient(145deg, rgba(25,25,43,.98), rgba(17,17,29,.98));
+      border: 1px solid var(--line); border-radius: 18px;
+      padding: 25px; margin: 18px 0; box-shadow: 0 14px 38px #0003;
+    }
+    .step { display: flex; gap: 16px; align-items: flex-start; }
+    .number {
+      flex: 0 0 38px; height: 38px; display: grid; place-items: center;
+      border-radius: 12px; background: #33245b; color: #d8caff; font-weight: 800;
+    }
+    h2 { font-size: 1.35rem; margin: 2px 0 10px; }
+    p { margin: 8px 0; }
+    .muted { color: var(--muted); }
+    a { color: #c4adff; }
+    .download {
+      display: inline-block; margin-top: 12px; padding: 11px 17px;
+      border-radius: 10px; color: white; text-decoration: none; font-weight: 700;
+      background: linear-gradient(135deg, var(--purple), var(--purple2));
+    }
+    code, pre {
+      font-family: Consolas, "Courier New", monospace;
+      background: #090912; border: 1px solid #302d46; border-radius: 9px;
+    }
+    code { padding: 2px 6px; color: #d9caff; }
+    pre { padding: 15px 17px; overflow-x: auto; color: #e4dcff; }
+    .note {
+      border-left: 4px solid var(--purple); background: #211a35;
+      padding: 13px 16px; border-radius: 0 10px 10px 0; margin-top: 14px;
+    }
+    .success { border-left-color: var(--green); background: #142920; }
+    ul { padding-left: 22px; }
+    li { margin: 6px 0; }
+    footer { border-top: 1px solid var(--line); color: var(--muted); padding: 22px 0 36px; font-size: .9rem; }
+    @media (max-width: 600px) {
+      header { padding-top: 38px; }
+      .card { padding: 19px; }
+      .step { gap: 12px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <div class="brand">GAMEHUB • HELP CENTER</div>
+    <h1>Disclaimer</h1>
+    <p class="intro">If your GameHub client isnt working properly, or not launching, it could be because you do not have Python installed.</p>
+    <h1>Python Installation</h1>
+    <p class="intro">This guide helps you install Python on a Windows 10 or Windows 11 computer and prepare it to run the GameHub application.</p>
+    <span class="tag">For beginners · about 5–10 minutes</span>
+  </header>
+
+  <main class="wrap">
+    <section class="card">
+      <div class="step">
+        <div class="number">1</div>
+        <div>
+          <h2>Open the official Python website</h2>
+          <p>Go to the official Python download page. Download the latest stable Python 3 version for Windows.</p>
+          <a class="download" href="https://www.python.org/downloads/windows/" target="_blank" rel="noopener noreferrer">Open the Python download page ↗</a>
+          <p class="muted">Download Python only from the official python.org website.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="step">
+        <div class="number">2</div>
+        <div>
+          <h2>Start the installer</h2>
+          <p>Open the installer file you downloaded. On the first screen of the installer, there is an important option:</p>
+          <div class="note"><strong>Select first:</strong> <code>Add python.exe to PATH</code></div>
+          <p>This option makes it easier to run Python from the command line. Then click <strong>Install Now</strong>.</p>
+          <p class="muted">If Windows asks for permission to install the application, verify that the publisher is the Python Software Foundation.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="step">
+        <div class="number">3</div>
+        <div>
+          <h2>Wait for installation to finish</h2>
+          <p>Allow the installer to complete. When you see the message <strong>Setup was successful</strong>, Python has been installed.</p>
+          <p>You can close the installer window by clicking <strong>Close</strong>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="step">
+        <div class="number">4</div>
+        <div>
+          <h2>Check that Python works</h2>
+          <ol>
+            <li>Open the Windows Start menu.</li>
+            <li>Type <strong>PowerShell</strong> and open it.</li>
+            <li>Enter the following command and press Enter:</li>
+          </ol>
+          <pre><code>py --version</code></pre>
+          <p>If the installation succeeded, PowerShell will display the Python version, for example <code>Python 3.x.x</code>.</p>
+          <div class="note success"><strong>Success!</strong> Python is ready to use.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="step">
+        <div class="number">5</div>
+        <div>
+          <h2>Install the libraries required by GameHub</h2>
+          <p>GameHub uses the CustomTkinter and Pillow libraries. Install them in PowerShell with this command:</p>
+          <pre><code>py -m pip install customtkinter pillow</code></pre>
+          <p>Wait until the installation finishes. An internet connection is required to download the libraries.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="step">
+        <div class="number">6</div>
+        <div>
+          <h2>Start GameHub</h2>
+          <p>In PowerShell, move to the folder where you saved the GameHub file. For example, if the file is in the Downloads folder, use:</p>
+          <pre><code>cd "$HOME\Downloads"</code></pre>
+          <p>If you named the file <code>gamehub.py</code>, start it with:</p>
+          <pre><code>py gamehub.py</code></pre>
+          <p>If the file is named <code>python.txt</code>, rename it first to <code>gamehub.py</code>. In File Explorer, verify that the file extension has actually changed.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Troubleshooting</h2>
+      <p><strong>Error: “py is not recognized”</strong></p>
+      <p class="muted">Restart PowerShell. If the problem continues, run the Python installer again and ensure that Python Launcher and the PATH option are enabled.</p>
+      <p><strong>Error: “No module named customtkinter”</strong></p>
+      <p class="muted">Reinstall the libraries with <code>py -m pip install customtkinter pillow</code>.</p>
+      <p><strong>GameHub does not start</strong></p>
+      <p class="muted">Open PowerShell in the folder containing the GameHub file and start the program from there so you can see any error message.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">GameHub • Python Installation Guide • Windows 10 / Windows 11</div>
+  </footer>
+</body>
+</html>
