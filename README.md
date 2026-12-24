@@ -1,6 +1,7 @@
-# GameHub v0.41 — GOATED EDITION
+# GameHub v3.1.1 — Latest version
 
 A dark desktop game launcher built with Python, CustomTkinter and Pillow.
+Fully customizable.
 
 ## Included
 - Steam and Epic installed-game discovery (local manifests)
@@ -15,11 +16,15 @@ A dark desktop game launcher built with Python, CustomTkinter and Pillow.
 - Local JSON statistics and cached cover images
 - Optional Steam playtime import through Steam Web API
 
-## Run
-1. Install Python 3.10 or newer.
-2. Double-click `install_and_run.bat`, or run:
-   `py -m pip install -r requirements.txt`
-   `py gamehub.py`
+## Setup
+_If the executable file is not in the **dist** folder, do these steps:_
+- Install Python 10 or newer.
+- Install Pillow and CustomTkinter from Windows Powershell.
+- Run setup.bat file.
+
+## Known bugs
+Please do not report these bugs:
+- No bugs (hopefully)
 
 ## Optional Steam playtime sync
 In GameHub > Settings, enter your Steam Web API key and SteamID64, save, then select Sync Steam Playtime. Steam profile game details must be public for the API to return owned-game playtime.
